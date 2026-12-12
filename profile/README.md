@@ -8,6 +8,10 @@
 
 We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for the information age.*
 
+## Latest release
+
+[Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
+
 | Layer | What it is | Status |
 |---|---|---|
 | Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working |
