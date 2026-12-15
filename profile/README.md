@@ -22,6 +22,17 @@ Both sets of documentation have step-by-step guides, a cheat sheet and practice 
 - 2026-12-15 — [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0)
 - 2026-12-15 — [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
 
+## Activity
+
+| Project | Downloads | Stars | Forks |
+|---|---|---|---|
+| [Universal Database](https://github.com/SaraswatiSystems/universal-database) | ![Universal Database release downloads](https://img.shields.io/github/downloads/SaraswatiSystems/universal-database/total?label=downloads&color=blue) | ![Universal Database stars](https://img.shields.io/github/stars/SaraswatiSystems/universal-database?label=stars&color=blue) | ![Universal Database forks](https://img.shields.io/github/forks/SaraswatiSystems/universal-database?label=forks&color=blue) |
+| [LLM Training Framework](https://github.com/SaraswatiSystems/llm-training) | ![LLM Training Framework release downloads](https://img.shields.io/github/downloads/SaraswatiSystems/llm-training/total?label=downloads&color=blue) | ![LLM Training Framework stars](https://img.shields.io/github/stars/SaraswatiSystems/llm-training?label=stars&color=blue) | ![LLM Training Framework forks](https://img.shields.io/github/forks/SaraswatiSystems/llm-training?label=forks&color=blue) |
+
+![Profile views](https://komarev.com/ghpvc/?username=SaraswatiSystems&label=Profile%20views&color=blue)
+
+Downloads count the files attached to each project's releases. Profile views count loads of this page and are approximate.
+
 ## The stack
 
 | Layer | What it is | Status | Where |
