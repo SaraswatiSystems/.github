@@ -8,18 +8,19 @@
 
 We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for the information age.*
 
-## Latest release
+## Latest releases
 
-[Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
+- [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) — train GPT-2 from scratch on one NVIDIA GPU with custom CUDA kernels.
+- [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) — a multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies.
 
 | Layer | What it is | Status |
 |---|---|---|
 | Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working |
-| Data engine | One engine for row, column, time-series, blob and vector data | Working |
-| AI runtime | Our own GPU runtime for training and serving language models | In progress |
+| Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released |
+| AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | Training released; serving in progress |
 | Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress |
 
-Our core repositories are private while we build. Public work will appear here as it is ready.
+Some core repositories remain private while we build. Public releases appear here as they are ready.
 
 - 🌐 [saraswatisystems.com](https://saraswatisystems.com)
 - 💼 [LinkedIn](https://www.linkedin.com/company/saraswatisystems)
