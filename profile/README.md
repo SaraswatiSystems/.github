@@ -11,7 +11,7 @@ We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for t
 ## Latest releases
 
 - [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) — train GPT-2 from scratch on one NVIDIA GPU with custom CUDA kernels.
-- [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) — a multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies.
+- [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) — a multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies. [Documentation and practice labs](https://saraswatisystems.github.io/universal-database/).
 
 | Layer | What it is | Status |
 |---|---|---|
