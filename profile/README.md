@@ -12,8 +12,8 @@ We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for t
 
 | Product | What you can do with it | Links |
 |---|---|---|
-| **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. Matches PyTorch mixed-precision training speed at batch 4 on an RTX 3090 | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) |
-| **Universal Database** | Run SQL, document, time-series, vector, blob and full-text workloads in one engine. Pure Python 3.12+, with no required dependencies | [Repository](https://github.com/SaraswatiSystems/universal-database) · [Documentation](https://saraswatisystems.github.io/universal-database/) · [Release 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) |
+| **Universal Database** | Keep row, column, time-series, blob and vector data in one engine, with SQL and full-text search. Pure Python 3.12+, with no required dependencies | [Repository](https://github.com/SaraswatiSystems/universal-database) · [Documentation](https://saraswatisystems.github.io/universal-database/) · [Release 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) |
+| **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. On an RTX 3090 it matches PyTorch mixed-precision training speed at batch 4 and is slower at larger batches; see [Performance](https://saraswatisystems.github.io/llm-training/wiki/Performance.html) | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) |
 
 Both sets of documentation have step-by-step guides, a cheat sheet and practice labs with solutions.
 
@@ -26,12 +26,12 @@ Both sets of documentation have step-by-step guides, a cheat sheet and practice 
 
 | Layer | What it is | Status | Where |
 |---|---|---|---|
-| Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working | Private |
+| Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working | Internal |
 | Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released | [universal-database](https://github.com/SaraswatiSystems/universal-database) |
 | AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | LLM Training Framework 1.0.0 released; serving in progress | [llm-training](https://github.com/SaraswatiSystems/llm-training) |
 | Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress | Private |
 
-The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). Some core repositories remain private while we build. Public releases appear here as they are ready.
+The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). The language is internal: we build it for our own operating system and products. Other repositories stay private while we build, and public releases appear here as they are ready.
 
 ## Licence
 
