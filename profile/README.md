@@ -8,19 +8,46 @@
 
 We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for the information age.*
 
+## Start here
+
+| Product | What you can do with it | Links |
+|---|---|---|
+| **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. Matches PyTorch mixed-precision training speed at batch 4 on an RTX 3090 | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) |
+| **Universal Database** | Run SQL, document, time-series, vector, blob and full-text workloads in one engine. Pure Python 3.12+, with no required dependencies | [Repository](https://github.com/SaraswatiSystems/universal-database) · [Documentation](https://saraswatisystems.github.io/universal-database/) · [Release 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) |
+
+Both sets of documentation have step-by-step guides, a cheat sheet and practice labs with solutions.
+
 ## Latest releases
 
-- [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) — train GPT-2 from scratch on one NVIDIA GPU with custom CUDA kernels.
-- [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) — a multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies. [Documentation and practice labs](https://saraswatisystems.github.io/universal-database/).
+- 2026-12-15 — [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0)
+- 2026-12-15 — [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
 
-| Layer | What it is | Status |
-|---|---|---|
-| Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working |
-| Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released |
-| AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | Training released; serving in progress |
-| Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress |
+## The stack
 
-Some core repositories remain private while we build. Public releases appear here as they are ready.
+| Layer | What it is | Status | Where |
+|---|---|---|---|
+| Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working | Private |
+| Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released | [universal-database](https://github.com/SaraswatiSystems/universal-database) |
+| AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | LLM Training Framework 1.0.0 released; serving in progress | [llm-training](https://github.com/SaraswatiSystems/llm-training) |
+| Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress | Private |
+
+The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). Some core repositories remain private while we build. Public releases appear here as they are ready.
+
+## Licence
+
+Our public releases are **source-available**, not OSI "open source". Each is offered under either of two licences, at your choice:
+
+- **PolyForm Noncommercial 1.0.0** — free for noncommercial use, personal research and study, and for charitable, educational, public research and government organizations.
+- **PolyForm Small Business 1.0.0** — free for companies with fewer than 100 people and less than 1,000,000 USD revenue in the prior tax year (2019 dollars, inflation-adjusted). Commercial use is allowed.
+
+Everyone else needs a commercial licence: email admin@saraswatisystems.com. This is a summary only; the binding terms are in the `NOTICE` file of each repository.
+
+## Contributing and security
+
+- Contributions are welcome under each project's Contributor License Agreement. See [CONTRIBUTING](https://github.com/SaraswatiSystems/.github/blob/main/CONTRIBUTING.md).
+- To report a security problem, see [SECURITY](https://github.com/SaraswatiSystems/.github/blob/main/SECURITY.md). Please do not open a public issue for it.
+
+## Contact
 
 - 🌐 [saraswatisystems.com](https://saraswatisystems.com)
 - 💼 [LinkedIn](https://www.linkedin.com/company/saraswatisystems)

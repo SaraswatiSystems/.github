@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/SaraswatiSystems/.github/blob/main/SECURITY.md
+    about: Do not open a public issue. Report it privately as described here.
+  - name: Commercial licence
+    url: https://saraswatisystems.com
+    about: For a commercial licence, email admin@saraswatisystems.com.
