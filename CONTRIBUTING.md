@@ -12,6 +12,7 @@ Thank you for wanting to help. This page applies to every public repository of S
 We accept contributions only under the Contributor License Agreement (CLA) of the project. It is the file `CLA.md` in each repository:
 
 - [LLM Training Framework CLA](https://github.com/SaraswatiSystems/llm-training/blob/main/CLA.md)
+- [MyLang CLA](https://github.com/SaraswatiSystems/mylang/blob/main/CLA.md)
 - [Universal Database CLA](https://github.com/SaraswatiSystems/universal-database/blob/main/CLA.md)
 
 You keep ownership of your contribution. The CLA gives the company the rights it needs to distribute the project under its licences, including commercial licences.
@@ -28,7 +29,7 @@ To sign, follow the "How to sign" section of the CLA: send the email it describe
 
 ## Reporting a bug
 
-Open an issue in the repository of the project. Include the exact command or code, the full error or output, and your environment (operating system, Python version, and for the training framework the GPU model and CUDA version).
+Open an issue in the repository of the project. Include the exact command or code, the full error or output, and your environment (operating system, Python version, for the training framework the GPU model and CUDA version, and for MyLang the SHA-256 of `bin/mylangc`).
 
 ## Security problems
 

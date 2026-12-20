@@ -30,3 +30,4 @@ The exact command or the smallest piece of code that shows the problem.
 - Operating system:
 - Python version:
 - For the training framework: GPU model and CUDA version:
+- For MyLang: SHA-256 of `bin/mylangc` (`sha256sum bin/mylangc`):

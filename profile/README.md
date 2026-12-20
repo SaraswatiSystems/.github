@@ -14,11 +14,13 @@ We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for t
 |---|---|---|
 | **Universal Database** | Keep row, column, time-series, blob and vector data in one engine, with SQL and full-text search. Pure Python 3.12+, with no required dependencies | [Repository](https://github.com/SaraswatiSystems/universal-database) · [Documentation](https://saraswatisystems.github.io/universal-database/) · [Release 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) |
 | **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. On an RTX 3090 it matches PyTorch mixed-precision training speed at batch 4 and is slower at larger batches; see [Performance](https://saraswatisystems.github.io/llm-training/wiki/Performance.html) | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) |
+| **MyLang** | Try an experimental systems language whose compiler is written in itself and builds itself byte-for-byte, with no assembler, linker or C library. Early preview: 33 of 117 example programs work; see [What does not work yet](https://saraswatisystems.github.io/mylang/wiki/Limits.html) | [Repository](https://github.com/SaraswatiSystems/mylang) · [Documentation](https://saraswatisystems.github.io/mylang/) · [Release 0.1.0-preview](https://github.com/SaraswatiSystems/mylang/releases/tag/v0.1.0-preview) |
 
-Both sets of documentation have step-by-step guides, a cheat sheet and practice labs with solutions.
+The Universal Database and LLM Training Framework documentation have step-by-step guides, a cheat sheet and practice labs with solutions. The MyLang documentation is a language guide with tested examples and a list of known limits.
 
 ## Latest releases
 
+- 2026-12-20 — [MyLang 0.1.0-preview](https://github.com/SaraswatiSystems/mylang/releases/tag/v0.1.0-preview) (pre-release)
 - 2026-12-15 — [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0)
 - 2026-12-15 — [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
 
@@ -28,6 +30,7 @@ Both sets of documentation have step-by-step guides, a cheat sheet and practice 
 |---|---|---|---|
 | [Universal Database](https://github.com/SaraswatiSystems/universal-database) | ![Universal Database release downloads](https://img.shields.io/github/downloads/SaraswatiSystems/universal-database/total?label=downloads&color=blue) | ![Universal Database stars](https://img.shields.io/github/stars/SaraswatiSystems/universal-database?label=stars&color=blue) | ![Universal Database forks](https://img.shields.io/github/forks/SaraswatiSystems/universal-database?label=forks&color=blue) |
 | [LLM Training Framework](https://github.com/SaraswatiSystems/llm-training) | ![LLM Training Framework release downloads](https://img.shields.io/github/downloads/SaraswatiSystems/llm-training/total?label=downloads&color=blue) | ![LLM Training Framework stars](https://img.shields.io/github/stars/SaraswatiSystems/llm-training?label=stars&color=blue) | ![LLM Training Framework forks](https://img.shields.io/github/forks/SaraswatiSystems/llm-training?label=forks&color=blue) |
+| [MyLang](https://github.com/SaraswatiSystems/mylang) | ![MyLang release downloads](https://img.shields.io/github/downloads/SaraswatiSystems/mylang/total?label=downloads&color=blue) | ![MyLang stars](https://img.shields.io/github/stars/SaraswatiSystems/mylang?label=stars&color=blue) | ![MyLang forks](https://img.shields.io/github/forks/SaraswatiSystems/mylang?label=forks&color=blue) |
 
 ![Profile views](https://komarev.com/ghpvc/?username=SaraswatiSystems&label=Profile%20views&color=blue)
 
@@ -37,12 +40,12 @@ Downloads count the files attached to each project's releases. Profile views cou
 
 | Layer | What it is | Status | Where |
 |---|---|---|---|
-| Language | Our own systems language, compiled to native code; its second compiler is written in itself and compiles itself | Working | Internal |
+| Language | MyLang, our own systems language, compiled to native code; its compiler is written in itself and compiles itself | MyLang 0.1.0-preview released | [mylang](https://github.com/SaraswatiSystems/mylang) |
 | Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released | [universal-database](https://github.com/SaraswatiSystems/universal-database) |
 | AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | LLM Training Framework 1.0.0 released; serving in progress | [llm-training](https://github.com/SaraswatiSystems/llm-training) |
 | Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress | Private |
 
-The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). The language is internal: we build it for our own operating system and products. Other repositories stay private while we build, and public releases appear here as they are ready.
+The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). Other repositories stay private while we build, and public releases appear here as they are ready.
 
 ## Licence
 

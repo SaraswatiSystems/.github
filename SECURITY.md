@@ -9,6 +9,7 @@ Security fixes are made for the latest release of each project.
 | Project | Supported version |
 |---|---|
 | LLM Training Framework | 1.0.x |
+| MyLang | 0.1.0-preview |
 | Universal Database | 1.0.x |
 
 ## Reporting a vulnerability
