@@ -13,13 +13,15 @@ We are named in honour of Maa Saraswati, the goddess of knowledge. *Vidyā for t
 | Product | What you can do with it | Links |
 |---|---|---|
 | **Universal Database** | Keep row, column, time-series, blob and vector data in one engine, with SQL and full-text search. Pure Python 3.12+, with no required dependencies | [Repository](https://github.com/SaraswatiSystems/universal-database) · [Documentation](https://saraswatisystems.github.io/universal-database/) · [Release 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0) |
-| **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. On an RTX 3090 it matches PyTorch mixed-precision training speed at batch 4 and is slower at larger batches; see [Performance](https://saraswatisystems.github.io/llm-training/wiki/Performance.html) | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0) |
+| **LLM Training Framework** | Train GPT-2 from scratch on one NVIDIA GPU, with no PyTorch in the training path. On an RTX 3090 it matches PyTorch mixed-precision training speed at batch 4 and is slower at larger batches; see [Performance](https://saraswatisystems.github.io/llm-training/wiki/Performance.html). Three models trained with it are on Hugging Face | [Repository](https://github.com/SaraswatiSystems/llm-training) · [Documentation](https://saraswatisystems.github.io/llm-training/) · [Release 1.0.1](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.1) · [Models](https://huggingface.co/saraswatisystems) |
 | **MyLang** | Try an experimental systems language whose compiler is written in itself and builds itself byte-for-byte, with no assembler, linker or C library. Early preview: 33 of 117 example programs work; see [What does not work yet](https://saraswatisystems.github.io/mylang/wiki/Limits.html) | [Repository](https://github.com/SaraswatiSystems/mylang) · [Documentation](https://saraswatisystems.github.io/mylang/) · [Release 0.1.0-preview](https://github.com/SaraswatiSystems/mylang/releases/tag/v0.1.0-preview) |
 
 The Universal Database and LLM Training Framework documentation have step-by-step guides, a cheat sheet and practice labs with solutions. The MyLang documentation is a language guide with tested examples and a list of known limits.
 
 ## Latest releases
 
+- 2026-12-22 — [GPT-2 Wikipedia models](https://huggingface.co/saraswatisystems) on Hugging Face: Large (720M), Medium (312M) and Small (92M), context 1024, trained from scratch with the LLM Training Framework
+- 2026-12-22 — [LLM Training Framework 1.0.1](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.1) (fixes four gradient bugs in 1.0.0)
 - 2026-12-20 — [MyLang 0.1.0-preview](https://github.com/SaraswatiSystems/mylang/releases/tag/v0.1.0-preview) (pre-release)
 - 2026-12-15 — [LLM Training Framework 1.0.0](https://github.com/SaraswatiSystems/llm-training/releases/tag/v1.0.0)
 - 2026-12-15 — [Universal Database 1.0.0](https://github.com/SaraswatiSystems/universal-database/releases/tag/v1.0.0)
@@ -42,7 +44,7 @@ Downloads count the files attached to each project's releases. Profile views cou
 |---|---|---|---|
 | Language | MyLang, our own systems language, compiled to native code; its compiler is written in itself and compiles itself | MyLang 0.1.0-preview released | [mylang](https://github.com/SaraswatiSystems/mylang) |
 | Data engine | A multi-model database with five storage engines (row, column, time-series, blob, vector), built in pure Python with zero external dependencies | Universal Database 1.0.0 released | [universal-database](https://github.com/SaraswatiSystems/universal-database) |
-| AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | LLM Training Framework 1.0.0 released; serving in progress | [llm-training](https://github.com/SaraswatiSystems/llm-training) |
+| AI runtime | Custom CUDA training stack for GPT-2; serving is in progress | LLM Training Framework 1.0.1 released, with three trained GPT-2 models; serving in progress | [llm-training](https://github.com/SaraswatiSystems/llm-training) · [models](https://huggingface.co/saraswatisystems) |
 | Operating system | A kernel written in our own language; early prototypes boot in a virtual machine | In progress | Private |
 
 The current status of every layer is on [The Stack](https://saraswatisystems.com/stack/). Other repositories stay private while we build, and public releases appear here as they are ready.
